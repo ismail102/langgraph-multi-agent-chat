@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+pytest.ini
+tests/
+
+# Runtime data -- not part of source, excluded entirely.
+data/
+
+.env
+.DS_Store
+
+# vLLM server logs/pid file (scripts/start_vllm.sh, scripts/stop_vllm.sh)
+logs/*
+!logs/.gitkeep

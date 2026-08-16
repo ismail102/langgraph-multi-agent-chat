@@ -1,0 +1,45 @@
+# --- Backend web app -------------------------------------------------------
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-multipart>=0.0.9
+python-dotenv>=1.0
+PyYAML>=6.0
+
+# --- Orchestration (LangGraph) + tracing (LangSmith) ------------------------
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=2.0
+langchain-core>=1.0
+langchain-openai>=1.0
+langsmith>=0.7
+
+# --- vLLM client is langchain-openai's ChatOpenAI pointed at vLLM's
+# OpenAI-compatible /v1 endpoint -- no separate `openai` dependency needed.
+
+# --- Web search agent (Tavily API) ------------------------------------------
+httpx>=0.27
+
+# --- Memory & state ----------------------------------------------------------
+chromadb>=0.5
+sentence-transformers>=3.0
+
+# --- Document parsing (RAG) ---------------------------------------------------
+pypdf
+python-docx
+
+# --- Image generation agent (FLUX.1-dev via diffusers, GPU) -----------------
+torch>=2.1
+diffusers>=0.30
+transformers>=4.44
+accelerate>=0.33
+sentencepiece
+protobuf
+pillow
+
+# --- Tests --------------------------------------------------------------------
+pytest>=8.0
+pytest-asyncio>=0.23
+
+# --- vLLM server itself (install separately if not already present, e.g. in
+# its own venv/conda env -- see README "Installing vLLM") ---------------------
+# vllm>=0.6
